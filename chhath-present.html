@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🙏 Chhath Puja E-Present 🙏</title>
+    <style>
+        /* Basic Reset and Styling */
+        body {
+            font-family: 'Arial', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            background-color: #f4e9d3; /* Light, earthy background */
+            color: #4a2c00; /* Dark brown text */
+            text-align: center;
+        }
+
+        /* The Present Box Container */
+        .present-box {
+            width: 300px;
+            padding: 20px;
+            background-color: #ff9933; /* Saffron/Orange color, symbolic of Chhath */
+            border: 10px solid #ffffff; /* White border for contrast */
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+            border-radius: 15px;
+            position: relative; /* For the ribbon */
+        }
+
+        /* The Ribbon Effect */
+        .present-box::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 40px;
+            height: 100%;
+            background-color: #ffcc00; /* Gold/Yellow for the ribbon */
+            z-index: 1;
+        }
+
+        .present-box::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 0;
+            transform: translateY(-50%);
+            width: 100%;
+            height: 40px;
+            background-color: #ffcc00; /* Gold/Yellow for the ribbon */
+            z-index: 1;
+        }
+
+        /* Content inside the box */
+        .present-content {
+            background-color: #ffe6b3; /* Lighter background for the message */
+            padding: 20px;
+            border-radius: 8px;
+            position: relative;
+            z-index: 2; /* To place content over the ribbon */
+        }
+
+        h1 {
+            color: #8b0000; /* Dark Red/Maroon */
+            margin-top: 0;
+            font-size: 1.8em;
+        }
+
+        p {
+            font-size: 1.1em;
+            line-height: 1.5;
+        }
+
+        .signature {
+            margin-top: 15px;
+            font-style: italic;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="present-box">
+        <div class="present-content">
+            <h1>🌺 Happy Chhath Puja! ☀️</h1>
+            <p>
+                May the divine blessings of <strong>Chhathi Maiya</strong> and <strong>Surya Dev</strong> fill your life with <strong>health, happiness, and prosperity</strong>.
+                We wish you a successful and spiritually enriching festival.
+            </p>
+            <p class="signature">
+                A present of good wishes from your loved ones. 🙏
+            </p>
+        </div>
+    </div>
+
+</body>
+</html>
